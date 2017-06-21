@@ -137,7 +137,7 @@ var requirejs = {
 
 ## 一个监控小工具
 
-随后，介绍一个 JavaScript stack trace 的小工具：https://github.com/CurtisCBS/monitor，工具由 [Curtis](https://github.com/CurtisCBS) 和 [mirreal](https://github.com/mirreal) 共同完成。
+随后，介绍一个 JavaScript stack trace 的小工具：https://github.com/CurtisCBS/monitor ，工具由 [Curtis](https://github.com/CurtisCBS) 和 [mirreal](https://github.com/mirreal) 共同完成。
 
 主要是用于捕获页面 JavaScript 异常报错，捕获异常类型包含:
 
